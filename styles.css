@@ -195,12 +195,24 @@ h3 {
       "eighth sixth fifth fifth";
     gap: 1.5rem;
   }
+
   .first {
     padding: 3.5rem 2rem;
   }
   .first h2 {
-    font-size: 3rem;
+    font-size: 3.5rem;
     width: 100%;
+  }
+  .second h3 {
+    font-size: 2.5rem;
+  }
+  .third h3 {
+    font-size: 2.5rem;
+  }
+  .third img {
+    width: 100%;
+    transform: translateY(4rem);
+    margin-block-start: -3rem;
   }
   .fourth {
     padding-inline-start: 2rem;
@@ -208,11 +220,16 @@ h3 {
   }
   .fourth img {
     width: 165%;
-    transform: translateX(4rem);
+    transform: translateX(5rem);
   }
   .fourth p {
     text-align: start;
-    padding-inline: 0;
+    /* padding-inline: 0; */
+    padding-inline-start: 0;
+    padding-inline-end: 1rem;
+  }
+  .fourth h3 {
+    font-size: 2rem;
   }
   .fifth {
     flex-direction: row;
@@ -224,12 +241,22 @@ h3 {
   }
   .fifth > h3 {
     text-align: left;
-    /* width: 75%; */
+    font-size: 2.5rem;
+  }
+  .sixth h2 {
+    font-size: 4rem;
+  }
+  .sixth img {
+    width: 70%;
+    margin-block-start: 2rem;
   }
   .seventh {
     display: flex;
     flex-direction: column;
     justify-content: center;
+  }
+  .seventh h3 {
+    font-size: 3rem;
   }
   .seventh img {
     width: 100%;
@@ -240,7 +267,7 @@ h3 {
     justify-content: space-between;
   }
   .eighth h3 {
-    font-size: 2rem;
+    font-size: 3rem;
   }
   .eighth img {
     width: 100%;
